@@ -38,3 +38,9 @@ If you have an iPhone or iPad with the [latest version of iOS or iPadOS](https:/
 1. Sign in to [ appleid.apple.com ](https://appleid.apple.com/)
 2. In the Sign-In and Security section, click Password.
 
+![website](https://github.com/mariiehajj/Apple-Passcode/blob/main/web-browser-appleid-apple-com-sign-in-security.png)
+3. Enter your current password, then enter a new password and confirm the new password. [Forgot your password](https://support.apple.com/kb/HT201487)?
+
+4. Click Change Password.
+
+
